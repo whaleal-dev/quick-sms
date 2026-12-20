@@ -50,7 +50,7 @@ function HomepageHeader() {
             开始阅读文档
           </Link>
           <Link
-            className="button button--info button--lg margin-left--md"
+            className="button button--outline button--secondary button--lg margin-left--md"
             to="/docs/platform/overview">
             用 Whaleal Messaging 云平台
           </Link>
