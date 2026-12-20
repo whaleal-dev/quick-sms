@@ -27,7 +27,6 @@ const config: Config = {
         docs: {
           routeBasePath: 'docs',
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/whaleal-dev/quick-sms/tree/main/docs-site/',
         },
         blog: false,
         theme: {
