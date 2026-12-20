@@ -7,7 +7,7 @@ const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
 const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/quick-sms/';
 
 const config: Config = {
-  title: 'Quick SMS 文档站',
+  title: 'Quick SMS 多供应商短信聚合 SDK | Whaleal 文档',
   tagline: '多供应商短信聚合 SDK · 国内与国际 · JDK 21',
   favicon: 'img/favicon.ico',
   future: {v4: true},
@@ -53,7 +53,7 @@ const config: Config = {
   themeConfig: {
     image: 'img/docusaurus-social-card.jpg',
     navbar: {
-      title: 'Quick SMS 文档站',
+      title: 'Quick SMS · Whaleal',
       logo: {
         alt: 'Quick SMS Logo',
         src: 'img/logo.svg',
@@ -95,8 +95,32 @@ const config: Config = {
             {label: '仓库 README', href: 'https://github.com/whaleal-dev/quick-sms#readme'},
           ],
         },
+        {
+          title: '独立子站',
+          items: [
+            {label: 'quick-sms', href: 'https://docs.whaleal.com/quick-sms/'},
+            {label: 'aihub', href: 'https://docs.whaleal.com/aihub/'},
+            {label: 'mongo-sync', href: 'https://docs.whaleal.com/mongo-sync/'},
+            {label: 'rds-sync', href: 'https://docs.whaleal.com/rds-sync/'},
+            {label: 'mongo-analyzer', href: 'https://docs.whaleal.com/mongo-analyzer/'},
+            {label: 'mongodb-exam-web', href: 'https://docs.whaleal.com/mongodb-exam-web/'},
+            {label: 'IELTS 雅思学习', href: 'https://ielts.whaleal.com/'},
+          ],
+        },
+        {
+          title: 'Whaleal 站点',
+          items: [
+            {label: '官网', href: 'https://www.whaleal.com'},
+            {label: '产品', href: 'https://www.whaleal.com/zh/products/'},
+            {label: '消息平台', href: 'https://www.whaleal.com/zh/platform/'},
+            {label: '渠道集成', href: 'https://www.whaleal.com/zh/integrations/'},
+            {label: '定价', href: 'https://www.whaleal.com/zh/pricing/'},
+            {label: '帮助中心', href: 'https://www.whaleal.com/zh/help/cart/'},
+            {label: '控制台', href: 'https://console.whaleal.com'},
+          ],
+        },
       ],
-      copyright: `Copyright (c) ${new Date().getFullYear()} whaleal-dev · 基于 Docusaurus 构建`,
+      copyright: `Copyright (c) ${new Date().getFullYear()} Whaleal. All rights reserved.`,
     },
     prism: {
       theme: prismThemes.github,

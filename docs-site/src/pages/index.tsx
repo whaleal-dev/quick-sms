@@ -88,7 +88,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={`${siteConfig.title}`}
-      description="Quick SMS：多供应商短信聚合 SDK，覆盖出站、入站、Report 与 Webhook。">
+      description="Quick SMS 是 Whaleal 出品的多供应商短信聚合 SDK，覆盖出站、入站、Report 与 Webhook，支持国内与国际通道。">
       <HomepageHeader />
       <main>
         <QuickNavigation />
