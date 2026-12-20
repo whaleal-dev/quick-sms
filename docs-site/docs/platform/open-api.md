@@ -12,10 +12,10 @@ https://api.whaleal.com/open/v1
 >
 > | 域名 | 是什么 | 能不能调 API |
 > |---|---|---|
-> | `app.whaleal.com` | 控制台 + 官网（前端静态站） | ❌ **不能**。它是 SPA，任意路径都会回落到首页 HTML |
+> | `console.whaleal.com` | 控制台 + 官网（前端静态站） | ❌ **不能**。它是 SPA，任意路径都会回落到首页 HTML |
 > | `api.whaleal.com` | 后端开放 API | ✅ 只有这个域名是接口 |
 >
-> 如果往 `app.whaleal.com/open/v1/...` 发请求，你会拿到一段 HTML 而不是 JSON —— 那不是接口报错，是域名用错了。
+> 如果往 `console.whaleal.com/open/v1/...` 发请求，你会拿到一段 HTML 而不是 JSON —— 那不是接口报错，是域名用错了。
 
 ## 鉴权
 
@@ -228,7 +228,7 @@ String key = System.getenv("SMS_API_KEY");
 
 接口定义在平台后端源码中有对应实现与契约测试：控制器 `OpenSmsController`、鉴权 `ApiKeyAuthFilter`、发送核 `SendService`、回调 `CallbackPusher`、形状锁 `OpenApiShapeTest`。**接口行为变更必须同步更新文档**，所以这里写的就是线上跑的。
 
-线上版（可分享给同事）：[app.whaleal.com/developers/api](https://app.whaleal.com/developers/api)
+线上版（可分享给同事）：[console.whaleal.com/developers/api](https://console.whaleal.com/developers/api)
 
 ---
 

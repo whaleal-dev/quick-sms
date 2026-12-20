@@ -2,9 +2,9 @@
 
 > 这一章介绍 **Whaleal Messaging** —— 一个托管式**多渠道短信中转平台**：把你在各家 CPaaS 的账号聚合成一套统一 API、一个统一后台。
 >
-> - 控制台：[app.whaleal.com](https://app.whaleal.com)
+> - 控制台：[console.whaleal.com](https://console.whaleal.com)
 > - 开放 API：`https://api.whaleal.com/open/v1`
-> - 线上 API 参考：[app.whaleal.com/developers/api](https://app.whaleal.com/developers/api)
+> - 线上 API 参考：[console.whaleal.com/developers/api](https://console.whaleal.com/developers/api)
 
 ## 这一章讲什么
 

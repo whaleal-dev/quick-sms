@@ -17,7 +17,7 @@
 
 ## 接入前：账号
 
-控制台地址：[app.whaleal.com](https://app.whaleal.com)，登录走 **Whaleal IDP**（`idp.whaleal.com`）统一身份，首次登录即建立租户，无需单独注册。
+控制台地址：[console.whaleal.com](https://console.whaleal.com)，登录走 **Whaleal IDP**（`idp.whaleal.com`）统一身份，首次登录即建立租户，无需单独注册。
 
 登录后你会看到左侧的功能区，本文涉及的主要有四个页面：
 

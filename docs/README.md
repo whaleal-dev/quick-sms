@@ -34,7 +34,7 @@
 | [能力路线图](https://docs.whaleal.com/quick-sms/docs/platform/roadmap) | 已上线能力与规划中的能力 |
 | [常见问题](https://docs.whaleal.com/quick-sms/docs/platform/faq) | 排错与对外口径 |
 
-控制台：<https://app.whaleal.com> · 开放 API 基址：`https://api.whaleal.com/open/v1`
+控制台：<https://console.whaleal.com> · 开放 API 基址：`https://api.whaleal.com/open/v1`
 
 文档站额外提供通用短信技术说明：**出站 · 入站 · Report · Webhook**。
 

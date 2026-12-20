@@ -6,7 +6,7 @@
 
 ## 两条链路，别混
 
-平台在 `app.whaleal.com` 和你的供应商之间有两条方向相反的回调：
+平台在 `console.whaleal.com` 和你的供应商之间有两条方向相反的回调：
 
 ```text
    你的系统 ──①POST /open/v1/sms/send──► Whaleal Messaging ──► Twilio / Vonage / Infobip ──► 用户

@@ -35,7 +35,7 @@ Quick SMS 的目标是：
 
 ## 不想自己维护通道？用托管平台
 
-[**Whaleal Messaging**](https://app.whaleal.com) 是同一套引擎的**托管交付形态**：把你在多家 CPaaS 的账号收进一个后台，向上暴露一套 HTTP API。
+[**Whaleal Messaging**](https://console.whaleal.com) 是同一套引擎的**托管交付形态**：把你在多家 CPaaS 的账号收进一个后台，向上暴露一套 HTTP API。
 
 | | Quick SMS（本仓库） | Whaleal Messaging（平台） |
 |---|---|---|
