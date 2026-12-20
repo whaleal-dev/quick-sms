@@ -97,7 +97,12 @@ export function ensureGtagLoaded(): void {
   });
   // 关掉 gtag 自动 page_view：SPA 路由切换不刷新页面，改由 trackPageView 手动发
   window.gtag('js', new Date());
-  window.gtag('config', GA_MEASUREMENT_ID, { send_page_view: false });
+  // 跨网域衡量：www / console / docs 共用本数据流，三站对称声明才会在点击出站链接时
+  // 自动加 _gl、落地站沿用同一 client_id（本站宿主即 docs.whaleal.com）。
+  window.gtag('config', GA_MEASUREMENT_ID, {
+    send_page_view: false,
+    linker: { domains: ['www.whaleal.com', 'console.whaleal.com', 'docs.whaleal.com'] },
+  });
 
   // 已同意过的老访客：立刻补交，否则他们的会话会被默认值一路拒到底
   if (getConsent() === 'granted') {
