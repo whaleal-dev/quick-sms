@@ -4,7 +4,7 @@
 
 | 目标 | 地址 |
 |------|------|
-| Maven Central | 坐标 `com.whaleal:*`（发成功后可在 [Central Search](https://central.sonatype.com) 查） |
+| Maven Central | 坐标 `com.whaleal:*`（发成功后可在 <a href="https://central.sonatype.com" rel="nofollow noopener" target="_blank">Central Search</a> 查） |
 
 ## 工作流
 
@@ -25,7 +25,7 @@
 
 #### 1. 认领命名空间
 
-1. 打开 [central.sonatype.com](https://central.sonatype.com) 登录  
+1. 打开 <a href="https://central.sonatype.com" rel="nofollow noopener" target="_blank">central.sonatype.com</a> 登录  
 2. **Namespaces** 中确认已有（或申请）**`com.whaleal`**  
 3. 与当前工程 `groupId` 一致（根 `pom.xml` 已是该值）
 
