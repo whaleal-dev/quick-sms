@@ -54,12 +54,25 @@
   letter-spacing: 0.2px;
 }
 
+/* footer 撑高：--ga-banner-space 由 ConsentBanner 在横幅显示期间写入 html 根
+   （= 横幅实测高度 + 偏移），避免 fixed 横幅压住版权行；表态后变量移除、margin 归零。 */
 .footer {
   --ifm-footer-background-color: #0f172a;
+  margin-bottom: var(--ga-banner-space, 0);
 }
 
-/* GA4 分析同意横幅（Consent Mode v2；样式与主站横幅口径一致：显式两按钮、拒绝不打扰） */
+/* GA4 分析同意横幅（Consent Mode v2；样式与主站横幅口径一致：显式两按钮、拒绝不打扰）
+   🔴 背景/文字用横幅专用变量，不要复用 --ifm-background-color：
+      Infima 在 :root 把它设为 #0000（透明），亮色模式下会让横幅透出下方
+      footer 内容、文字与深色 footer 叠在一起看不清。专用值保证任何主题下都是
+      不透明实底 + 成对前景色。 */
 .ga-consent-banner {
+  --ga-banner-bg: #ffffff;
+  --ga-banner-fg: #1c1e21;
+  --ga-banner-border: #d1d5db;
+  --ga-banner-btn-border: #9ca3af;
+  --ga-banner-btn-hover: #e5e7eb;
+
   position: fixed;
   left: 50%;
   bottom: 24px;
@@ -71,18 +84,27 @@
   gap: 12px 20px;
   max-width: min(760px, calc(100vw - 32px));
   padding: 14px 20px;
-  border: 1px solid var(--ifm-color-emphasis-300, #d1d5db);
+  border: 1px solid var(--ga-banner-border);
   border-radius: 10px;
-  background: var(--ifm-background-color, #fff);
-  box-shadow: 0 8px 24px rgb(15 23 42 / 12%);
+  background: var(--ga-banner-bg);
+  color: var(--ga-banner-fg);
+  box-shadow: 0 8px 24px rgb(15 23 42 / 20%);
   font-size: 14px;
   line-height: 1.6;
+}
+
+[data-theme='dark'] .ga-consent-banner {
+  --ga-banner-bg: #172134;
+  --ga-banner-fg: #f3f5f8;
+  --ga-banner-border: #3a4557;
+  --ga-banner-btn-border: #6b7688;
+  --ga-banner-btn-hover: #26313f;
 }
 
 .ga-consent-banner__text {
   flex: 1 1 320px;
   margin: 0;
-  color: var(--ifm-font-color-base, #1c1e21);
+  color: var(--ga-banner-fg);
 }
 
 .ga-consent-banner__actions {
@@ -110,12 +132,12 @@
 
 .ga-consent-banner__btn--decline {
   background: transparent;
-  border-color: var(--ifm-color-emphasis-400, #9ca3af);
-  color: var(--ifm-font-color-base, #1c1e21);
+  border-color: var(--ga-banner-btn-border);
+  color: var(--ga-banner-fg);
 }
 
 .ga-consent-banner__btn--decline:hover {
-  background: var(--ifm-color-emphasis-200, #e5e7eb);
+  background: var(--ga-banner-btn-hover);
 }
 
 @media (max-width: 480px) {
