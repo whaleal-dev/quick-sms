@@ -11,6 +11,20 @@ const config: Config = {
   tagline: '多供应商短信聚合 SDK · 国内与国际 · JDK 21',
   favicon: 'img/favicon.ico',
   future: {v4: true},
+  headTags: [
+    {
+      tagName: 'script',
+      attributes: {type: 'application/ld+json'},
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'Quick SMS 多供应商短信聚合 SDK',
+        url: 'https://docs.whaleal.com/quick-sms/',
+        inLanguage: 'zh-CN',
+        description: 'Quick SMS 是 Java 多供应商短信聚合 SDK，覆盖出站、入站、状态报告与 Webhook；仅做短信，不含邮件与 WhatsApp。',
+      }),
+    },
+  ],
   url: siteUrl,
   baseUrl: siteBaseUrl,
   organizationName: 'whaleal-dev',
