@@ -24,6 +24,18 @@ const config: Config = {
         description: 'Quick SMS 是 Java 多供应商短信聚合 SDK，覆盖出站、入站、状态报告与 Webhook；仅做短信，不含邮件与 WhatsApp。',
       }),
     },
+    {
+      // 百度统计（docs.whaleal.com 站点）：docs 域各站共用同一 ID。
+      tagName: 'script',
+      attributes: {},
+      innerHTML: `var _hmt = _hmt || [];
+(function() {
+var hm = document.createElement("script");
+hm.src = "https://hm.baidu.com/hm.js?a592df7e4a0c989182fad01e4332e365";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(hm, s);
+})();`,
+    },
   ],
   url: siteUrl,
   baseUrl: siteBaseUrl,
