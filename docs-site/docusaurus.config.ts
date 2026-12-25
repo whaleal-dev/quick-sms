@@ -7,7 +7,7 @@ const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
 const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/quick-sms/';
 
 const config: Config = {
-  title: 'Quick SMS 多供应商短信聚合 SDK | Whaleal 文档',
+  title: 'Quick SMS 多供应商短信聚合 SDK',
   tagline: '多供应商短信聚合 SDK · 国内与国际 · JDK 21',
   favicon: 'img/favicon.ico',
   future: {v4: true},
