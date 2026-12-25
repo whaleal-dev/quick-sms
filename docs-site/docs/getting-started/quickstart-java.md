@@ -1,3 +1,6 @@
+---
+title: "纯 Java 快速开始"
+---
 # JavaSE / 纯 Java 快速开始
 
 不依赖 Spring，用工厂 / Builder 发信。

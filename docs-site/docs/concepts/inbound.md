@@ -1,3 +1,6 @@
+---
+title: "入站短信"
+---
 # 入站（Inbound / MO）
 
 入站短信（Mobile Originated，MO）指：**用户主动给某个号码发短信，厂商再把内容推给你**。

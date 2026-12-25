@@ -7,7 +7,7 @@ const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
 const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/quick-sms/';
 
 const config: Config = {
-  title: 'Quick SMS 多供应商短信聚合 SDK',
+  title: 'Quick SMS 短信 SDK',
   tagline: '多供应商短信聚合 SDK · 国内与国际 · JDK 21',
   favicon: 'img/favicon.ico',
   future: {v4: true},
@@ -41,6 +41,8 @@ s.parentNode.insertBefore(hm, s);
   baseUrl: siteBaseUrl,
   organizationName: 'whaleal-dev',
   projectName: 'quick-sms',
+  // 百度统计 SPA 站内跳转 PV 补报（首屏由 <head> hm.js 上报，仅 docs.whaleal.com 放行）
+  clientModules: [require.resolve('./src/client/baidu-tongji.ts')],
   onBrokenLinks: 'throw',
   i18n: {
     defaultLocale: 'zh-Hans',

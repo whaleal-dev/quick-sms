@@ -1,3 +1,6 @@
+---
+description: "Quick SMS 核心类型速查：SmsClient、SmsClients、Builder、请求与结果模型及凭证字段。"
+---
 # API 详解
 
 ## 核心类型

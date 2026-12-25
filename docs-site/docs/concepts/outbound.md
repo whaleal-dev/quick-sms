@@ -1,3 +1,6 @@
+---
+title: "出站（MT）"
+---
 # 出站（Outbound / MT）
 
 出站短信（Mobile Terminated，MT）指：**由你的系统发起，经短信厂商投递给用户手机**。这是最常见的能力。

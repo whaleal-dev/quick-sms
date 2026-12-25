@@ -1,3 +1,6 @@
+---
+description: "选型常见问题：什么时候用 Quick SMS SDK，什么时候用 Whaleal Messaging 托管平台。"
+---
 # 常见问题
 
 ## 选型：SDK 还是平台

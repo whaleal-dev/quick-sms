@@ -1,3 +1,6 @@
+---
+title: "Spring Boot"
+---
 # Spring Boot 快速开始
 
 按 Quick SMS 的「无强制 yml」约定，介绍 Spring Boot 下的依赖、Bean 与发信步骤。

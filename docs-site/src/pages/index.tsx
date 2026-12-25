@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import Head from '@docusaurus/Head';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 
@@ -42,7 +43,7 @@ function HomepageHeader() {
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
         <Heading as="h1" className="hero__title">
-          {siteConfig.title}
+          Quick SMS 多供应商短信聚合 SDK
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className={styles.buttons}>
@@ -89,6 +90,8 @@ export default function Home(): ReactNode {
     <Layout
       title={`${siteConfig.title}`}
       description="Quick SMS 是 Java 多供应商短信聚合 SDK，覆盖出站、入站、状态报告与 Webhook；仅做短信，不含邮件与 WhatsApp。">
+      {/* 首页 title 固定完整定位标题，不受文档页站点短名后缀影响 */}
+      <Head><title>Quick SMS 多供应商短信聚合 SDK</title></Head>
       <HomepageHeader />
       <main>
         <QuickNavigation />

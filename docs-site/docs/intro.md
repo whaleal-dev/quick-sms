@@ -1,3 +1,6 @@
+---
+description: "Quick SMS 是 Java 多供应商短信聚合 SDK，覆盖出站、入站、状态报告与 Webhook，仅做短信。"
+---
 # 前言
 
 ## Quick SMS —— 让发送短信变得更简单

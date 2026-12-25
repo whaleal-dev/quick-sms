@@ -1,3 +1,6 @@
+---
+description: "quick-sms 仓库的 CI 与 CD 配置：自动化测试、文档构建与 GitHub Pages 发布流程。"
+---
 # CI / CD 说明
 
 仓库：[whaleal-dev/quick-sms](https://github.com/whaleal-dev/quick-sms)

@@ -1,3 +1,7 @@
+---
+description: "Quick SMS 公开文档站的 GitHub Pages 地址、构建入口与发布流程说明。"
+title: "文档站部署"
+---
 # GitHub Pages 部署
 
 公开文档地址：

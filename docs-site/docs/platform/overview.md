@@ -1,3 +1,6 @@
+---
+title: "云平台总览"
+---
 # Whaleal Messaging 云平台
 
 > 这一章介绍 **Whaleal Messaging** —— 一个托管式**多渠道短信中转平台**：把你在各家 CPaaS 的账号聚合成一套统一 API、一个统一后台。

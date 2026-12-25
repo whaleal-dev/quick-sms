@@ -1,3 +1,6 @@
+---
+title: "状态报告（DLR）"
+---
 # 状态报告（Report / DLR）
 
 状态报告（Delivery Report，DLR）回答一个问题：**这条出站短信现在处于什么状态？**
